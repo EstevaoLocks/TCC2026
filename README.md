@@ -1,5 +1,5 @@
-# Cantina Project 0
-_The Master Project_
+# Viridis 0
+_The TCC Project_
 
 `!Important;`
 ### Utilização do Git e versionamento
